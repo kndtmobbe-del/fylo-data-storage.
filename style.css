@@ -1,0 +1,216 @@
+.attribution { font-size: 11px; text-align: center; position: fixed; bottom: 0; left: 50%; transform: translateX(-50%)}
+.attribution a { color: hsl(287, 45%, 44%); }
+
+body {
+  background-color: hsl(229, 53%, 13%);
+  background-image: url("bg-desktop.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: bottom center;
+  height: 700px;
+  font-family: Raleway;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fylo-data-storage {
+  display: flex;
+  gap: 30px;
+  align-items: end;
+}
+
+.left-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  height: 200px;
+  width: 300px;
+  background-color: hsl(228, 56%, 26%);
+  justify-content: center;
+  border-top-right-radius: 100px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.logo {
+  width: 130px;
+  margin-left: 30px;
+}
+
+.icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.icons img {
+  height: 25px;
+  width: 25px;
+  object-fit: contain;
+}
+
+.icons div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: hsl(229, 57%, 11%);
+  height: 45px;
+  width: 45px;
+  border-radius: 5px;
+}
+
+.right-section {
+  background-color: hsl(228, 56%, 26%);
+  width: 450px;
+  height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 10px;
+  padding: 0px 50px;
+  position: relative;
+}
+
+.storage-left {
+  position: absolute;
+  background-color: white;
+  text-align: top;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 9px;
+  margin: 0;
+  color: rgb(80, 78, 78);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  top: -30px;
+  right: 50px;
+}
+
+.storage-left::after  {
+  content:"";
+  position: absolute;
+  bottom: -20px;
+  right: 0px;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid white;
+  border-top: 15px solid white;
+  border-bottom: 15px solid transparent;
+}
+
+strong {
+  color: black;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.progress-bar {
+ height: 16px;
+ background-color: hsl(229, 57%, 11%);
+ border-radius: 8px;
+}
+
+.progress {
+  height: 12px;
+  width: 330px;
+  background: linear-gradient(to right,hsl(6, 100%, 80%),hsl(335, 100%, 65%));
+  border-radius: 6px;
+  margin-top: 2px;
+  margin-left: 2px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+.bubble  {
+  height: 9px;
+  width: 9px;
+  border-radius: 5px;
+  background-color: white;
+  margin-right: 2px;
+}
+
+.status {
+  display: flex;
+  justify-content: space-between;
+}
+
+.status p {
+  color: white;
+}
+
+span {
+  color: white;
+  font-weight: 600;
+}
+
+p {
+  color: rgb(194, 194, 194);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+
+  body {
+    display: flex;
+    justify-content: center;
+    height: 0 auto;
+    background-image: url("bg-mobile.png");
+    background-size: contain;
+  }
+
+  .fylo-data-storage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .right-section {
+    width: 200px;
+  }
+
+  .progress {
+    width: 140px;
+  }
+
+  p {
+   font-size: 12px;
+  }
+
+  .storage-left {
+    position: absolute;
+    background-color: white;
+    text-align: top;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-size: 9px;
+    margin: 0;
+    color: rgb(80, 78, 78);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    top: 120px;
+    right: 50%;
+    transform: translateX(50%);
+  }
+
+  .storage-left::after  {
+    content:"";
+    position: absolute;
+    bottom: -20px;
+    right: 0px;
+    width: 0;
+    height: 0;
+    border-top: 10px solid transparent;
+    border-right: 10px solid transparent;
+  }
+}
